@@ -7,7 +7,8 @@ across the **MEAN** stack (MongoDB, Express, Angular, Node).
 > Built for the Harvard Extension School *Web Application Development* course. Included in my
 > portfolio as a working full-stack example alongside the React/MERN [checklist app](https://github.com/jrodthedesigner/checklist-app).
 
-🔗 **Live demo:** _add your Render URL after deploy_
+🔗 **Live demo:** https://mean-visitor-registry.onrender.com
+_(Free hosting — the server sleeps when idle, so the first load may take ~30–50s to wake.)_
 
 ## Architecture
 
