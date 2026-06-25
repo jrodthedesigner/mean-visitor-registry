@@ -1,0 +1,18 @@
+<div class="container">
+<h1>{{ title }}</h1>
+<p class="content">Welcome to the Homepage! <strong>Visitor form</strong> is live! Click on <strong>Add Visitor</strong> below. Also, here is some feedback from recent visitors!</p>
+<nav style="display: flex; align-items: center; gap: 1rem; background: #333; padding: 1rem; border-radius: 6px; margin-bottom: 1.5rem;">
+  <a routerLink="/visitors" style="color: white; text-decoration: none; font-weight: bold;">Visitor List</a>
+  <a routerLink="/add" style="color: white; text-decoration: none; font-weight: bold;">Add Visitor</a>
+  <button (click)="resetDemo()" title="Restore the demo to its default sample visitors"
+    style="margin-left: auto; color: white; background: #b91c1c; border: none; padding: 0.4rem 0.8rem; border-radius: 4px; font-weight: bold; cursor: pointer;">
+    Reset demo
+  </button>
+</nav>
+<p style="margin: -0.5rem 0 1.5rem; font-size: 0.8rem; color: #666;">
+  Public demo — sample data resets periodically, and the free server may take ~30–50s to wake on first load.
+</p>
+
+<hr>
+<router-outlet></router-outlet>
+</div>

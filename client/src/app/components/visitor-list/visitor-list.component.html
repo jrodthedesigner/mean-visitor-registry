@@ -1,0 +1,8 @@
+<h2>Visitor List</h2>
+<ul>
+  <li *ngFor="let visitor of visitors">
+    <strong>{{ visitor.name }}</strong>: {{ visitor.feedback }}
+    <button (click)="onEdit(visitor._id)">Edit</button>
+    <button (click)="onDelete(visitor._id)">Delete</button>
+  </li>
+</ul>

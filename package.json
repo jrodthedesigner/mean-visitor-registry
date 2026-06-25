@@ -1,0 +1,15 @@
+{
+  "name": "mean-visitor-registry",
+  "version": "1.0.0",
+  "private": true,
+  "description": "MEAN-stack visitor registry — Angular client served by an Express/MongoDB API (single origin).",
+  "scripts": {
+    "install-all": "npm install --prefix client && npm install --prefix server",
+    "build": "npm run install-all && npm run build --prefix client",
+    "start": "node server/bin/www",
+    "dev": "concurrently \"npm run dev --prefix server\" \"npm start --prefix client\""
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.0"
+  }
+}
